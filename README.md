@@ -1,7 +1,11 @@
 # Stadium Strikers
 
-A 5-a-side football game under the lights, built for the make.fun
-"Make the best soccer game" bounty. You play the **Ember Foxes** (red)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/Cervus121212/zesty-penguin-63/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/Cervus121212/zesty-penguin-63/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
+A 5-a-side football game under the lights, built for the [make.fun
+"Make the best soccer game" bounty](https://make.fun/bounty/best-soccer-game-20261207-1600). You play the **Ember Foxes** (red)
 against the **Azure Wolves** (blue) in a 3-minute match: dribble, pass,
 charge a shot, beat the keeper — and do it again after the whistle.
 
